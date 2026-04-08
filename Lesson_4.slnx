@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/starter/">
+    <Project Path="Task1.Visitor.Starter/Task1.Visitor.Starter.csproj" Id="2e13a174-56e2-47ec-bce5-00466f5c6021" />
+    <Project Path="Task2.Chain.Starter/Task2.Chain.Starter.csproj" Id="53e1d6ad-61fc-4127-aa27-a240d01d760a" />
+    <Project Path="Task3.Template.Starter/Task3.Template.Starter.csproj" Id="00d873e6-bd33-4e2e-86fb-b90bac4d7409" />
+    <Project Path="Task4.Adapter.Starte/Task4.Adapter.Starte.csproj" Id="673ddfe4-e16e-4c1a-adff-9c8bbb818567" />
+    <Project Path="Task5.CommandFacade.Starter/Task5.CommandFacade.Starter.csproj" Id="5071f702-a0d7-4769-babf-bea9a244edcd" />
+  </Folder>
+  <Project Path="Task1.Visitor/Task1.Visitor.csproj" />
+  <Project Path="Task2.Chain/Task2.Chain.csproj" />
+  <Project Path="Task3.Template/Task3.Template.csproj" Id="6f6c11e9-ae00-401e-8a63-e3517624535b" />
+  <Project Path="Task4.Adapter/Task4.Adapter.csproj" Id="705e8025-1657-457e-89eb-05de9af2068f" />
+  <Project Path="Task5.CommandFacade/Task5.CommandFacade.csproj" Id="8a70e9eb-0a42-42c5-9ba0-77161f96cdff" />
+</Solution>
